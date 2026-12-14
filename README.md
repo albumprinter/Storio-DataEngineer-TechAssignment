@@ -12,7 +12,7 @@ The project contains [seeds](https://docs.getdbt.com/docs/building-a-dbt-project
 
 ## Running this project
 
-Prerequisities: Python >= 3.8
+Prerequisities: Python >= 3.13
 
 1. Install the project in a virtual environment using your favorite python/env management tool
    - `uv`
